@@ -1,0 +1,21 @@
+# Maven / Java build outputs
+target/
+*.war
+*.jar
+*.class
+
+# Frontend dependencies & builds
+node_modules/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+*.local
+
+# IDE & OS metadata
+.idea/
+.vscode/
+nbproject/
+.DS_Store
